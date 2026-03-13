@@ -1,0 +1,1 @@
+{"name":"약 복용 관리","short_name":"약관리","description":"나만의 약 복용 관리 앱","start_url":"/medication-app/","display":"standalone","background_color":"#ffffff","theme_color":"#4F46E5","lang":"en","scope":"/medication-app/","icons":[{"src":"pwa-192x192.png","sizes":"192x192","type":"image/png"},{"src":"pwa-512x512.png","sizes":"512x512","type":"image/png"}]}
